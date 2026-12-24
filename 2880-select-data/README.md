@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/select-data">2880. Select Data</a></h2><h3>Easy</h3><hr><pre>
+<h2><a href="https://leetcode.com/problems/select-data">3074. Select Data</a></h2><h3>Easy</h3><hr><pre>
 DataFrame students
 +-------------+--------+
 | Column Name | Type   |
